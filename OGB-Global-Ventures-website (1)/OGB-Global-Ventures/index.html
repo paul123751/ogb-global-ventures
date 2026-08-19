@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OGB Global Ventures — everyday essentials, well made.">
+  <title>OGB Global Ventures — Everyday, Well Made</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <div class="nav-inner">
+        <a class="logo" href="index.html" aria-label="OGB Global Ventures home">
+          <svg class="logo-mark" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+            <circle cx="13" cy="13" r="12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M8 15L13 8L18 15" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+            <line x1="9" y1="17" x2="17" y2="17" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          OGB Global Ventures
+        </a>
+
+        <div class="nav-links">
+          <a href="#categories">Categories</a>
+          <a href="#products">Shop</a>
+          <a href="#story">About</a>
+          <a href="#newsletter">Journal</a>
+        </div>
+
+        <div class="nav-right">
+          <button class="cart-btn" type="button" data-open-cart aria-label="Open shopping cart">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M4 8h16l-1.5 11.5a2 2 0 0 1-2 1.5H7.5a2 2 0 0 1-2-1.5L4 8Z"/>
+              <path d="M8 8V6a4 4 0 0 1 8 0v2"/>
+            </svg>
+            Cart <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-brass">Est. Everyday Goods</div>
+          <h1 id="hero-title">The little things,<br>done <em>properly</em>.</h1>
+          <p>
+            Stationery, home fragrance, kitchen tools, and personal care —
+            sourced and finished with the same care, whatever the aisle.
+          </p>
+
+          <div class="btn-row">
+            <a href="#products" class="btn btn-primary">Shop the collection</a>
+            <a href="#story" class="btn-ghost">About OGB →</a>
+          </div>
+        </div>
+
+        <div class="seal-stage" aria-hidden="true">
+          <div class="seal-ring"></div>
+          <div class="seal">
+            <svg viewBox="0 0 96 96" fill="none">
+              <circle cx="48" cy="48" r="40" stroke="#e6d6b0" stroke-width="1"/>
+              <path d="M30 60L48 28L66 60" stroke="#e6d6b0" stroke-width="1.5" stroke-linejoin="round"/>
+              <line x1="34" y1="64" x2="62" y2="64" stroke="#e6d6b0" stroke-width="1.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories" aria-labelledby="categories-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Categories</div>
+          <h2 id="categories-title">Everything for the home, in one place</h2>
+        </div>
+
+        <div class="cat-grid">
+          <article class="cat-card">
+            <svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <rect x="4" y="3" width="16" height="18" rx="1"/>
+              <line x1="8" y1="7" x2="16" y2="7"/>
+              <line x1="8" y1="11" x2="16" y2="11"/>
+              <line x1="8" y1="15" x2="13" y2="15"/>
+            </svg>
+            <h3>Stationery</h3>
+            <p>Notebooks, cards, pens, and everyday paper goods.</p>
+          </article>
+
+          <article class="cat-card">
+            <svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <path d="M12 3c2 3 5 6 5 10a5 5 0 0 1-10 0c0-4 3-7 5-10Z"/>
+            </svg>
+            <h3>Air Fresheners</h3>
+            <p>Room sprays, diffusers, and long-lasting car scents.</p>
+          </article>
+
+          <article class="cat-card">
+            <svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <path d="M6 3v7a3 3 0 0 0 6 0V3"/>
+              <line x1="9" y1="10" x2="9" y2="21"/>
+              <path d="M17 3c-1.5 2-1.5 6 0 8v10"/>
+            </svg>
+            <h3>Kitchen Utensils</h3>
+            <p>Everyday cookware tools built to outlast the trend cycle.</p>
+          </article>
+
+          <article class="cat-card">
+            <svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <path d="M9 3h6v4l-2 2v3h-2V9l-2-2V3Z"/>
+              <path d="M8 12h8v6a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3v-6Z"/>
+            </svg>
+            <h3>Personal Care</h3>
+            <p>Toothbrushes, toothpaste, and daily essentials.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">The Shop</div>
+          <h2 id="products-title">Reserve favorites</h2>
+        </div>
+
+        <div class="prod-grid" id="prodGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="story-inner">
+        <blockquote>
+          "Good design shouldn't be reserved for the expensive aisle."
+          <cite>— OGB Global Ventures</cite>
+        </blockquote>
+
+        <div class="copy">
+          <div class="eyebrow eyebrow-brass">About Us</div>
+          <h2 id="story-title" class="visually-hidden">About OGB Global Ventures</h2>
+          <p class="copy-lead">
+            OGB Global Ventures sources everyday essentials — stationery,
+            home fragrance, kitchen tools, and personal care — and holds
+            every category to the same standard: things that work well and
+            hold up to daily use.
+          </p>
+          <p>
+            We work directly with manufacturers to keep quality high and
+            prices fair, cutting out the markup that usually comes with
+            "premium" branding.
+          </p>
+          <p>One roof, every category — that's the whole idea.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="news" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="eyebrow">Stay in the loop</div>
+      <h2 id="newsletter-title">New stock, straight to your inbox</h2>
+      <p>New arrivals and restocks across every category, roughly once a month.</p>
+
+      <form class="news-form" id="newsletterForm">
+        <label class="visually-hidden" for="newsletterEmail">Email address</label>
+        <input id="newsletterEmail" type="email" placeholder="your@email.com" required autocomplete="email">
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <p class="form-message" id="newsletterMessage" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="logo footer-logo" href="index.html">OGB Global Ventures</a>
+      <div class="fine">© 2026 OGB Global Ventures. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty — for now.</p>
+    </div>
+
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn btn-primary checkout-btn" id="checkoutBtn" type="button">
+        Checkout
+      </button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/newsletter.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
